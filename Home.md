@@ -4,7 +4,7 @@ Please have a look and help build out portions of this wiki. This is probably ou
 ### Sections
 Briefly separated into parts:
 * Data Mining Tools
-* Tableau/Visualization Tools
+* Tableau/Visualization Tools (needs a page, please feel free to build this out!)
 
 Here are some resources that would should prove useful:
 https://www.census.gov/geo/maps-data/data/cd_state.html
