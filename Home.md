@@ -6,7 +6,7 @@ Briefly separated into parts:
 * Data Mining Tools
 * Tableau/Visualization Tools (needs a page, please feel free to build this out!)
 
-Here are some resources that would should prove useful:
+### Uncategorized but useful resources:
 https://www.census.gov/geo/maps-data/data/cd_state.html
 
 http://neighborhoodnexus.org/maps-and-data/profiles/
